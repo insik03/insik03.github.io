@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="전방 LiDAR 기반 ANYmal-C 장애물 주행에서 PPO와 SAC를 비교한 실험의 설계, 성공률, 실패 양상과 후속 결과입니다.">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>ANYmal-C 장애물 회피 연구 | 유인식</title>
+  <link rel="alternate" hreflang="en" href="./anymal-c.html">
+  <link rel="alternate" hreflang="ko" href="./anymal-c-ko.html">
+  <link rel="alternate" hreflang="x-default" href="./anymal-c.html">
+</head>
+<body id="top" class="research-page">
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="./ko.html">유인식</a>
+      <nav aria-label="주 메뉴">
+        <a href="./ko.html#research">연구 목록 <span aria-hidden="true">↗</span></a>
+        <a href="#method">실험 설계</a>
+        <a href="#results">결과</a>
+      </nav>
+      <div class="header-tools">
+        <a class="nav-github" href="https://github.com/insik03" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="language-link" href="./anymal-c.html" hreflang="en" lang="en">English</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main-content">
+    <article>
+      <header class="research-intro">
+        <p class="publication-meta">가상물리융합산업포럼 제7차 심포지엄 · 2026.11 · 우수논문상</p>
+        <h1>전방 LiDAR 기반 <span class="tech-name">ANYmal-C</span> 장애물 주행에서 PPO와 SAC의 성능 및 실패 양상 비교</h1>
+        <p class="research-byline">유인식 제1저자 · 한국기술교육대학교 MICLAB</p>
+        <p>같은 시뮬레이션 환경에서 사족보행 로봇의 주행 정책을 PPO와 SAC로 학습시켰습니다. 두 정책이 목표에 도달한 비율과 더불어, 어떤 상황에서 주행에 실패하는지 영상과 로그로 비교했습니다.</p>
+      </header>
+
+      <figure class="research-visual">
+        <img src="./assets/anymal-course.webp" width="1280" height="720" alt="격자 바닥의 장애물 통로. 출발점 가까이에 ANYmal-C, 통로 중간에 붉은 장애물 네 개가 있다." fetchpriority="high">
+        <figcaption>Isaac Lab의 고정 8 m 장애물 주행 환경</figcaption>
+      </figure>
+
+      <section class="section research-content" id="method" aria-labelledby="method-title">
+        <div class="section-heading"><h2 id="method-title">실험 설계</h2></div>
+        <dl class="timeline">
+          <div><dt>정책 입력</dt><dd>전방 LiDAR 거리 31개, 로봇 상태, 상대 목표 위치, 직전 주행 명령 등을 포함한 총 53차원 관측</dd></div>
+          <div><dt>비교 조건</dt><dd>같은 사전학습 보행 제어기, 관측과 18개 보상 항, 알고리즘별 약 800만 환경 스텝</dd></div>
+          <div><dt>평가</dt><dd>두 환경 시드에서 고정 8 m 구간을 주행하고, 목표 반경 안에서 속도를 낮춘 채 1초 동안 머물면 성공으로 판정</dd></div>
+        </dl>
+        <p>고수준 정책은 0.2초마다 전후 이동, 좌우 이동, 회전 속도 명령을 내립니다. 저수준 보행 제어기는 이 명령을 관절 움직임으로 바꿉니다. 두 정책에 장애물의 실제 좌표나 지도는 주지 않았습니다. 누적 회전이 180°를 넘으면 감독기가 주행을 중단했습니다.</p>
+      </section>
+
+      <section class="section research-content" id="results" aria-labelledby="results-title">
+        <div class="section-heading"><h2 id="results-title">심포지엄 발표 결과</h2></div>
+        <p>목표 쪽으로 느리게 움직일 때의 벌점을 높인 조건(가중치 −12)에서 PPO의 도착률이 더 높았습니다. PPO는 누적 회전 제한으로 정지하는 경우가 많았고, SAC는 시간 초과가 주요 실패였습니다.</p>
+        <div class="result-columns">
+          <table>
+            <caption>목표 도달 성공률</caption>
+            <thead><tr><th scope="col">정책</th><th scope="col">시드 1</th><th scope="col">시드 2</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PPO</th><td>85.85%</td><td>85.42%</td></tr>
+              <tr><th scope="row">SAC</th><td>79.32%</td><td>79.22%</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption>회전 제한 정지율</caption>
+            <thead><tr><th scope="col">정책</th><th scope="col">시드 1</th><th scope="col">시드 2</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PPO</th><td>9.61%</td><td>10.15%</td></tr>
+              <tr><th scope="row">SAC</th><td>0.18%</td><td>0.23%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="figure-note">성공률은 완료된 에피소드를 분모로 사용합니다. 회전 제한 정지율에는 미완료 시도도 포함됩니다.</p>
+        <div class="result-columns failure-examples">
+          <figure>
+            <img src="./assets/anymal-ppo-turn.webp" width="760" height="428" alt="PPO 주행에서 ANYmal-C가 장애물이 놓인 통로 초반에 회전한 상태로 정지한 화면" loading="lazy">
+            <figcaption>PPO · 누적 회전 제한으로 정지한 사례</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/anymal-sac-timeout.webp" width="760" height="428" alt="SAC 주행에서 제한 시간이 끝나도 ANYmal-C가 출발 구역 근처에 머문 화면" loading="lazy">
+            <figcaption>SAC · 목표에 도달하기 전에 시간이 끝난 사례</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section research-content" id="follow-up" aria-labelledby="follow-up-title">
+        <div class="section-heading"><h2 id="follow-up-title">후속 실험과 한계</h2></div>
+        <p>발표 이후 고정 8 m 조건에서 정책을 추가로 비교했습니다. 검토한 후속 결과 중 최고 성공률은 PPO <strong>88.06% / 87.45%</strong>, SAC <strong>84.76% / 85.51%</strong>였습니다. 두 평가 환경에서 각각 90%에 도달한다는 목표는 달성하지 못했습니다.</p>
+        <p>두 평가 시드는 장애물 환경을 바꿔 확인한 결과입니다. 발표 실험은 한 개의 학습 시드를 사용했고, 주행 성능은 시뮬레이션에서 확인했습니다. 서로 다른 학습 시드와 실물 로봇에서도 같은 실패 양상이 나타나는지는 후속 검증이 필요합니다.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="./ko.html#research"><span aria-hidden="true">←</span> 연구 목록</a>
+      <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

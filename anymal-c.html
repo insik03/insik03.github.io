@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Experimental setup, goal-reaching rates, failure modes, and follow-up results for PPO and SAC on front-LiDAR-based ANYmal-C obstacle navigation.">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>ANYmal-C Navigation Research | Insik Yoo</title>
+  <link rel="alternate" hreflang="en" href="./anymal-c.html">
+  <link rel="alternate" hreflang="ko" href="./anymal-c-ko.html">
+  <link rel="alternate" hreflang="x-default" href="./anymal-c.html">
+</head>
+<body id="top" class="research-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="./index.html">Insik Yoo</a>
+      <nav aria-label="Main navigation">
+        <a href="./index.html#research"><span aria-hidden="true">←</span> Research</a>
+        <a href="#method">Methods</a>
+        <a href="#results">Results</a>
+      </nav>
+      <div class="header-tools">
+        <a class="nav-github" href="https://github.com/insik03" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="language-link" href="./anymal-c-ko.html" hreflang="ko" lang="ko">한국어</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main-content">
+    <article>
+      <header class="research-intro">
+        <p class="publication-meta">7th Symposium of the Cyber-Physical Convergence Industry Forum · Nov 2026 · Best Paper Award</p>
+        <h1>Performance Evaluation of PPO and SAC for Front LiDAR Based <span class="tech-name">ANYmal-C</span> Obstacle Navigation</h1>
+        <p class="research-byline"><strong>I. Yoo</strong>, G. Min, and S. Kim · MICLAB, KOREATECH</p>
+        <p>We trained quadruped navigation policies with PPO and SAC under matched simulation conditions. We compared their goal-reaching rates and used rollout videos and logs to identify how each policy failed.</p>
+      </header>
+
+      <figure class="research-visual">
+        <img src="./assets/anymal-course.webp" width="1280" height="720" alt="ANYmal-C at the start of a grid-marked corridor with four red obstacles" fetchpriority="high">
+        <figcaption>Fixed 8 m obstacle course in Isaac Lab</figcaption>
+      </figure>
+
+      <section class="section research-content" id="method" aria-labelledby="method-title">
+        <div class="section-heading"><h2 id="method-title">Experimental setup</h2></div>
+        <dl class="timeline">
+          <div><dt>Policy inputs</dt><dd>A 53-dimensional observation vector, including 31 front LiDAR range readings, robot state, relative goal position, and the previous navigation command</dd></div>
+          <div><dt>Matched conditions</dt><dd>Same pretrained locomotion controller, observations, and 18 reward terms, with approximately 8 million environment steps for each algorithm</dd></div>
+          <div><dt>Evaluation</dt><dd>Two environment seeds on a fixed 8 m course. A rollout succeeded when the robot slowed down and stayed inside the goal radius for one second.</dd></div>
+        </dl>
+        <p>The high-level policy issued forward, lateral, and yaw velocity commands every 0.2 seconds. A low-level locomotion controller converted these commands into joint movements. Neither policy received obstacle coordinates or a map. A supervisor stopped each rollout when cumulative rotation exceeded 180°.</p>
+      </section>
+
+      <section class="section research-content" id="results" aria-labelledby="results-title">
+        <div class="section-heading"><h2 id="results-title">Results presented at the symposium</h2></div>
+        <p>With the stronger penalty for low speed toward the goal (weight −12), PPO reached the goal more often. PPO triggered the cumulative rotation limit more frequently. Timeouts were a major source of failure for SAC.</p>
+        <div class="result-columns">
+          <table>
+            <caption>Goal-reaching success rate</caption>
+            <thead><tr><th scope="col">Policy</th><th scope="col">Seed 1</th><th scope="col">Seed 2</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PPO</th><td>85.85%</td><td>85.42%</td></tr>
+              <tr><th scope="row">SAC</th><td>79.32%</td><td>79.22%</td></tr>
+            </tbody>
+          </table>
+          <table>
+            <caption>Rotation-limit stop rate</caption>
+            <thead><tr><th scope="col">Policy</th><th scope="col">Seed 1</th><th scope="col">Seed 2</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PPO</th><td>9.61%</td><td>10.15%</td></tr>
+              <tr><th scope="row">SAC</th><td>0.18%</td><td>0.23%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="figure-note">Success rates are calculated over completed episodes. Rotation-limit stop rates are calculated over all attempts, including incomplete episodes.</p>
+        <div class="result-columns failure-examples">
+          <figure>
+            <img src="./assets/anymal-ppo-turn.webp" width="760" height="428" alt="A PPO rollout in which ANYmal-C turns and stops near the start of the obstacle course" loading="lazy">
+            <figcaption>PPO · Stopped at the cumulative rotation limit</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/anymal-sac-timeout.webp" width="760" height="428" alt="A SAC rollout in which ANYmal-C remains near the starting area when time runs out" loading="lazy">
+            <figcaption>SAC · Timed out before reaching the goal</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section research-content" id="follow-up" aria-labelledby="follow-up-title">
+        <div class="section-heading"><h2 id="follow-up-title">Follow-up experiments and limitations</h2></div>
+        <p>In follow-up tests on the fixed 8 m course, the best observed success rates across the two evaluation seeds were <strong>88.06% / 87.45%</strong> for PPO and <strong>84.76% / 85.51%</strong> for SAC. Neither policy reached the target of 90% on both evaluation seeds.</p>
+        <p>The two evaluation seeds changed the obstacle layout. The symposium experiments used one training seed and were evaluated in simulation. Whether these failure patterns persist across additional training seeds and on physical hardware remains an open question.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="./index.html#research"><span aria-hidden="true">←</span> Research overview</a>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="한국기술교육대학교 컴퓨터공학부 유인식의 포트폴리오. 로봇 강화학습 연구, 숨은길과 Tollm, BCSD Lab 병합 기여를 소개합니다.">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>유인식 | 연구·개발 포트폴리오</title>
+  <link rel="alternate" hreflang="en" href="./index.html">
+  <link rel="alternate" hreflang="ko" href="./ko.html">
+  <link rel="alternate" hreflang="x-default" href="./index.html">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="#top">유인식</a>
+      <nav aria-label="주 메뉴">
+        <a href="#news">소식</a>
+        <a href="#research">연구</a>
+        <a href="#work">프로젝트</a>
+        <a href="#experience">이력·수상</a>
+        <a href="#pull-requests">PR 활동</a>
+      </nav>
+      <div class="header-tools">
+        <a class="nav-github" href="https://github.com/insik03" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="language-link" href="./index.html" hreflang="en" lang="en">English</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main-content">
+    <section class="profile" id="about" aria-labelledby="profile-title">
+      <div class="profile-copy">
+        <h1 id="profile-title"><span lang="en">Insik Yoo</span> <span class="name-ko" lang="ko">유인식</span></h1>
+        <p class="profile-role">MICLAB 학부연구생 · 한국기술교육대학교</p>
+        <p class="eyebrow">Reinforcement Learning · Robotics</p>
+        <div class="profile-bio">
+          <p class="profile-lead">한국기술교육대학교 컴퓨터공학부 학부생으로, MICLAB에서 김성제 교수님의 지도를 받으며 강화학습을 이용한 사족보행 로봇의 자율이동을 연구하고 있습니다. 또한 민준기 교수님의 지도를 받으며 졸업설계로 오투입 분류 로봇팔을 설계하고 구현하고 있습니다. 앞으로는 시뮬레이션에서 학습한 이동 및 조작 정책을 실물 로봇에 옮기고, 그 행동이 어떻게 달라지는지 실험으로 확인하는 연구를 하고 싶습니다.</p>
+        </div>
+        <dl class="profile-facts">
+          <dt>교내 활동</dt>
+          <dd><a href="#bcsd-education">BCSD Lab 백엔드 교육장</a></dd>
+          <dt>지도교수</dt>
+          <dd>김성제 교수님 (연구실, MICLAB) · 민준기 교수님 (공학설계·학부 지도교수)</dd>
+        </dl>
+        <ul class="tags chips" aria-label="연구 관심사"><li>강화학습</li><li>사족보행 로봇</li><li>Sim-to-Real</li><li>백엔드</li></ul>
+        <p class="opportunities">인턴십과 산학장학생 기회에 관심이 있습니다. 관련 제안은 언제든 이메일로 연락 주세요.</p>
+        <ul class="profile-links" aria-label="관련 링크">
+          <li><a href="mailto:dbdlstlr25@koreatech.ac.kr">dbdlstlr25@koreatech.ac.kr</a></li>
+          <li><a href="https://github.com/insik03">GitHub</a></li>
+        </ul>
+      </div>
+      <figure class="profile-figure">
+        <img src="./assets/profile.webp" width="440" height="440" alt="유인식 프로필 사진" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="section news" id="news" aria-labelledby="news-title">
+      <div class="section-heading"><h2 id="news-title">소식</h2></div>
+      <ul class="news-list">
+        <li><time datetime="2026-12">2026.12</time><span>BCSD Lab 백엔드 교육장을 맡았습니다.</span></li>
+        <li><time datetime="2026-11">2026.11</time><span>가상물리융합산업포럼 제7차 심포지엄에서 <a href="./anymal-c-ko.html">ANYmal-C 연구</a>로 우수논문상을 받았습니다.</span></li>
+        <li><time datetime="2026-07">2026.07</time><span>MICLAB 학부연구생으로 사족보행 로봇 강화학습 연구를 시작했습니다.</span></li>
+        <li><time datetime="2026-03">2026.03</time><span>한국기술교육대학교 컴퓨터공학부에 편입했습니다.</span></li>
+      </ul>
+    </section>
+
+    <section class="section research" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <h2 id="research-title">연구</h2>
+      </div>
+      <article class="publication" id="anymal" aria-labelledby="anymal-title">
+        <a class="publication-figure" href="./anymal-c-ko.html" aria-label="ANYmal-C 연구 상세 보기">
+          <img src="./assets/anymal-course.webp" width="1280" height="720" alt="격자 바닥 통로에서 네 개의 장애물을 마주한 ANYmal-C의 시뮬레이션">
+        </a>
+        <div class="publication-copy">
+          <h3 id="anymal-title"><a href="./anymal-c-ko.html">전방 LiDAR 기반 <span class="tech-name">ANYmal-C</span> 장애물 주행에서 PPO와 SAC의 성능 및 실패 양상 비교</a></h3>
+          <p class="publication-meta">유인식 제1저자 · 가상물리융합산업포럼 제7차 심포지엄 · 2026.11</p>
+          <p>동일한 보행 제어기, 관측과 보상 조건에서 PPO와 SAC 주행 정책을 비교했습니다. PPO가 더 자주 목표에 도달했지만 회전 제한으로 더 자주 정지했고, SAC는 시간 초과가 주요 실패였습니다.</p>
+          <div class="project-links"><a href="./anymal-c-ko.html">실험 설계와 결과 <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section learning" id="learning" aria-labelledby="learning-title">
+      <div class="section-heading"><h2 id="learning-title">로봇·강화학습 프로젝트</h2></div>
+      <div class="projects">
+          <article class="project project-with-image" id="so101" aria-labelledby="so101-title">
+            <div class="project-heading">
+              <p class="category">졸업설계 · 민준기 교수님 지도</p>
+              <h3 id="so101-title">재활용 오분류 교정 로봇</h3>
+            </div>
+            <figure class="project-image concept-image">
+              <img src="./assets/so101-concept.webp" width="1286" height="1000" alt="팀 공유 HTML의 전체 구상도. 책상 후면 레일에 달린 SO-101 로봇팔이 5리터 수거함 세 개를 가로지르고, 상단에는 RGB 센서와 열화상 센서 및 조명이 배치되어 있다." loading="lazy">
+              <figcaption>팀 설계 HTML · 5 L 수거함 세 개를 배치한 작업대 구상</figcaption>
+            </figure>
+            <div class="project-copy">
+              <p>어긋난 분류를 바로잡도록 SO-101, 가이드 레일, 센서, 수거함을 한 작업대에 배치했습니다. 얇은 고무 패드 턱과 빈 2 L 페트병을 병목에서 받치는 전용 턱을 설계했습니다.</p>
+              <p class="project-note">CAD로 조립 간섭을 검토했습니다. 실물 파지와 이동 경로는 검증 전입니다.</p>
+            </div>
+          </article>
+      </div>
+      <dl class="timeline">
+        <div id="sb3-her">
+          <dt>Stable-Baselines3 HER</dt>
+          <dd>
+            <p>비트 반전 환경에서 DQN + HER 예제를 재현한 뒤, SAC와 <code>HerReplayBuffer</code>를 목표 조건부 주차 환경에 적용했습니다. <code>future</code> 전략으로 같은 에피소드에서 나중에 도달한 목표를 다시 붙여 학습하는 과정을 실습했습니다.</p>
+            <details class="learning-demo">
+              <summary>주차 시뮬레이션 영상 보기</summary>
+              <figure>
+                <video controls playsinline preload="none" poster="./assets/her-parking.webp" width="600" height="300" aria-label="무작위로 주차된 차량 사이에 주차하는 SAC + HER 에이전트">
+                  <source src="./assets/her-parking.mp4" type="video/mp4">
+                </video>
+                <figcaption>HighwayEnv parking-v0의 SAC + HER 주차 예시. 녹색 차량이 학습한 에이전트, 파란 칸이 목표 주차칸입니다.</figcaption>
+              </figure>
+            </details>
+            <div class="project-links"><a href="https://stable-baselines3.readthedocs.io/en/master/modules/her.html">SB3 HER 공식 문서 <span aria-hidden="true">↗</span></a></div>
+          </dd>
+        </div>
+        <div id="highway-driving">
+          <dt>고속도로 주행 시뮬레이션</dt>
+          <dd>
+            <p>4차선 <code>highway-v0</code> 환경에서 SB3 PPO 정책을 학습시켰습니다. 속도 보상과 충돌 페널티를 조정하고, 시뮬레이션에서 속도·차선 변경·충돌을 확인했습니다.</p>
+            <details class="learning-demo">
+              <summary>시뮬레이션 영상 보기</summary>
+              <figure>
+                <video controls playsinline preload="none" poster="./assets/highway-driving.webp" width="600" height="150" aria-label="고속도로 시뮬레이션에서 주행하는 PPO 에이전트">
+                  <source src="./assets/highway-driving.mp4" type="video/mp4">
+                </video>
+                <figcaption>HighwayEnv의 PPO 주행 예시. 녹색 차량이 학습한 에이전트입니다.</figcaption>
+              </figure>
+            </details>
+            <div class="project-links"><a href="https://highway-env.farama.org/environments/highway/">HighwayEnv 공식 문서 <span aria-hidden="true">↗</span></a></div>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">이력·활동</h2>
+      </div>
+      <dl class="timeline">
+        <div id="bcsd-education">
+          <dt>BCSD Lab · 백엔드 교육장</dt>
+          <dd><time datetime="2026-12">2026.12</time> ~ 현재</dd>
+        </div>
+        <div>
+          <dt>창업동아리 엔투엔 · 팀장</dt>
+          <dd>활동 중</dd>
+        </div>
+        <div>
+          <dt>창업동아리 뉴럴랩 · 팀원</dt>
+          <dd>활동 중</dd>
+        </div>
+        <div>
+          <dt>한국기술교육대학교 · 컴퓨터공학부</dt>
+          <dd><time datetime="2026-03">2026.03</time> 편입 · <time datetime="2028-02">2028.02</time> 졸업 예정</dd>
+        </div>
+        <div>
+          <dt>MICLAB · 학부연구생</dt>
+          <dd><time datetime="2026-07">2026.07</time> ~ <time datetime="2026-12">2026.12</time> · 사족보행 로봇 강화학습</dd>
+        </div>
+        <div>
+          <dt>청주대학교 · 인공지능소프트웨어학과</dt>
+          <dd>2022 ~ 2025 · 2학년 수료</dd>
+        </div>
+      </dl>
+
+      <section class="awards" id="awards" aria-labelledby="awards-title">
+        <h3 id="awards-title">수상</h3>
+        <dl class="timeline">
+          <div>
+            <dt>가상물리융합산업포럼 제7차 심포지엄</dt>
+            <dd><strong>우수논문상</strong> · <a href="./anymal-c-ko.html">ANYmal-C 주행 정책 비교 연구</a></dd>
+          </div>
+          <div>
+            <dt>2026 충남 앵커 창업 아이디어 경진대회</dt>
+            <dd>기술창업 부문 <strong>장려상</strong></dd>
+          </div>
+        </dl>
+      </section>
+    </section>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">기타 프로젝트</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project" id="sumeungil" aria-labelledby="sumeungil-title">
+          <div class="project-heading">
+            <p class="category">AI 여행 서비스 · 팀 리드</p>
+            <h3 id="sumeungil-title">숨은길</h3>
+          </div>
+          <div class="project-copy project-standalone">
+            <p>관광 공공데이터와 혼잡도 예측, 여행 취향을 바탕으로 여행지와 하루 코스를 추천하는 서비스입니다. 팀을 이끌며 AI 코스의 조건 선택과 동선 표시를 구현하고, 로컬 LLM의 관광지 소개 출력 품질을 개선했습니다.</p>
+            <p class="project-note">2026 관광데이터 활용 공모전 출품</p>
+            <ul class="tags" aria-label="사용 기술"><li>Python</li><li>Ollama</li><li>Gemini</li><li>PostgreSQL</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/insik03/sumeungil">GitHub 저장소 <span aria-hidden="true">↗</span></a>
+              <a href="https://sumeungil.co.kr/">서비스 주소 <span aria-hidden="true">↗</span></a>
+              <label class="arch-toggle"><input type="checkbox"> 시스템 구성도 <span aria-hidden="true">↓</span></label>
+            </div>
+            <figure class="arch-figure">
+                <a href="./assets/sumeungil-architecture.webp"><img src="./assets/sumeungil-architecture.webp" width="1800" height="1000" alt="숨은길 인프라 구성도: NAVER Cloud VM 한 대에 nginx, Next.js 프론트엔드, FastAPI 백엔드, PostgreSQL, Ollama, Prometheus, 백업을 두고 공공데이터와 외부 서비스를 호출하는 구조" loading="lazy"></a>
+                <figcaption>NAVER Cloud VM 한 대와 Docker Compose로 운영하는 실제 배포 구성 (2026.09 기준)</figcaption>
+              </figure>
+          </div>
+        </article>
+
+          <article class="project" id="tollm" aria-labelledby="tollm-title">
+            <div class="project-heading">
+              <p class="category">백엔드 · 개인 개발</p>
+              <h3 id="tollm-title">Tollm</h3>
+            </div>
+            <div class="project-copy">
+              <p>여러 LLM 제공자를 하나의 API로 연결하는 게이트웨이입니다. Spring Boot와 Redis를 사용해 요청 빈도 제한, 사용량 한도, 응답 캐시와 팀별 집계를 구현했습니다.</p>
+              <ul class="tags" aria-label="사용 기술"><li>Java</li><li>Spring Boot</li><li>Redis</li><li>MySQL</li></ul>
+              <div class="project-links"><a href="https://github.com/insik03/Tollm">GitHub 저장소 <span aria-hidden="true">↗</span></a>
+                <label class="arch-toggle"><input type="checkbox"> 요청 처리 구조 <span aria-hidden="true">↓</span></label>
+              </div>
+              <figure class="arch-figure">
+                <a href="./assets/tollm-architecture.svg"><img src="./assets/tollm-architecture.svg" width="1160" height="600" alt="Tollm 요청 처리 파이프라인: 인증, 요청 제한과 사용량 한도, 응답 캐시, 제공자 라우팅, 로깅" loading="lazy"></a>
+                <figcaption>/v1 요청 하나가 인증, 제한, 캐시, 라우팅을 거쳐 기록되기까지의 단계</figcaption>
+              </figure>
+          </div>
+        </article>
+
+          <article class="project" id="koin" aria-labelledby="koin-title">
+            <div class="project-heading">
+              <p class="category">백엔드 · BCSD Lab</p>
+              <h3 id="koin-title">KOIN</h3>
+            </div>
+            <div class="project-copy">
+              <p>한국기술교육대학교 생활 서비스에서 팀원 모집 게시글과 프로필을 구현했습니다. 게시판 정렬, 버스 운행 요일 저장, 영양사 웹의 식단 조회 오류도 수정했습니다.</p>
+              <div class="project-links"><a href="#pull-requests">병합 PR 보기 <span aria-hidden="true">↓</span></a></div>
+            </div>
+          </article>
+
+
+          <article class="project project-with-image" id="night-rules" aria-labelledby="night-title">
+            <div class="project-heading">
+              <p class="category">Unreal Engine · 개인 프로젝트</p>
+              <h3 id="night-title">야간수칙</h3>
+            </div>
+            <figure class="project-image project-image-dark game-image">
+              <img src="./assets/night-rules.webp" width="1000" height="560" alt="어두운 고시원 벽에 UV 손전등을 비추자 나타난 손바닥 흔적" loading="lazy">
+              <figcaption>Windows 프로토타입 · UV 조사 장면</figcaption>
+            </figure>
+            <div class="project-copy">
+              <p>수칙을 지키며 고시원의 단서를 찾아가는 심리공포 게임 프로토타입을 개인으로 개발했습니다. UV 손전등을 비출 때만 드러나는 손바닥 단서를 구현하고 Windows 시연 장면을 검증했습니다.</p>
+              <div class="project-links"><a href="https://github.com/insik03/night-rules">GitHub 저장소 <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="section" id="pull-requests" aria-labelledby="pr-title">
+      <div class="section-heading"><h2 id="pr-title">PR 활동</h2></div>
+      <p class="pr-intro">PR은 모두 GitHub에 공개되어 있습니다. 아래는 어떤 작업을 했는지와 대표 PR입니다.</p>
+      <button class="pr-more" type="button" popovertarget="pr-activity">PR 활동 더보기 <span aria-hidden="true">↑</span></button>
+      <div class="pr-sheet" id="pr-activity" popover="auto" role="dialog" aria-labelledby="pr-sheet-title">
+        <div class="pr-sheet-heading">
+          <h3 id="pr-sheet-title">PR 활동</h3>
+          <button type="button" popovertarget="pr-activity" popovertargetaction="hide" autofocus>닫기</button>
+        </div>
+        <div class="pr-groups">
+          <article class="pr-group">
+            <h3>숨은길 <span>팀 리드 · 102건 작성 · 101건 병합</span></h3>
+            <ul>
+              <li><strong>AI 코스 플래너</strong> 로컬 Ollama 모델에서 Gemini API로 전환하고(<a href="https://github.com/insik03/sumeungil/pull/63">#63</a>), 자유 서술 요청에서 Gemini가 실제 후보 스팟을 고르게 했으며(<a href="https://github.com/insik03/sumeungil/pull/95">#95</a>), 24시간 캐시와 일일 비용 상한을 넣었습니다(<a href="https://github.com/insik03/sumeungil/pull/136">#136</a>).</li>
+              <li><strong>추천·데이터</strong> 매칭도에 희소 태그 가중치를 주고(<a href="https://github.com/insik03/sumeungil/pull/190">#190</a>), 추천 명소의 카테고리 편중을 막고(<a href="https://github.com/insik03/sumeungil/pull/146">#146</a>), 반려동물·무장애 데이터를 보강했습니다(<a href="https://github.com/insik03/sumeungil/pull/114">#114</a>).</li>
+              <li><strong>계정·보안</strong> 동의 전에는 계정이 생기지 않도록 가입 순서를 바꾸고(<a href="https://github.com/insik03/sumeungil/pull/168">#168</a>), 24시간 슬라이딩 세션을 도입하고(<a href="https://github.com/insik03/sumeungil/pull/83">#83</a>), 전체 보안 점검 결과를 수정했습니다(<a href="https://github.com/insik03/sumeungil/pull/163">#163</a>).</li>
+              <li><strong>릴리스·운영</strong> v0.2.0부터 v0.6.3까지 버전마다 릴리스 PR을 올리고, 실패하던 CI를 고치고(<a href="https://github.com/insik03/sumeungil/pull/42">#42</a>), 배포 사고 후 스키마 업그레이드 회귀 테스트를 추가했습니다(<a href="https://github.com/insik03/sumeungil/pull/180">#180</a>).</li>
+            </ul>
+            <div class="project-links"><a href="https://github.com/insik03/sumeungil/pulls?q=is%3Apr%20author%3Ainsik03">숨은길 PR 전체 <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pr-group">
+            <h3>BCSD Lab <span>12건 병합</span></h3>
+            <ul>
+              <li><strong>KOIN 팀원 모집</strong> 모집 게시글과 프로필(<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2355">#2355</a>), 알림 개별 삭제 API(<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2363">#2363</a>)를 구현했습니다.</li>
+              <li><strong>오류 수정</strong> 게시판을 등록일 기준으로 정렬하고(<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2460">#2460</a>), 어드민 버스 시간표에 운행 요일을 저장하고(<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2399">#2399</a>), 영양사 웹 식단 조회의 CORS 차단을 고쳤습니다(<a href="https://github.com/BCSDLab/BCSD_united/pull/118">BCSD_united#118</a>).</li>
+            </ul>
+            <div class="project-links"><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Ainsik03%20org%3ABCSDLab">BCSD Lab PR 전체 <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="pr-updated"><time datetime="2026-12-04">2026.12.04</time> 기준 공개 GitHub 집계</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <strong>유인식</strong>
+      <a href="https://github.com/insik03">GitHub @insik03 <span aria-hidden="true">↗</span></a>
+      <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

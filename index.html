@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Insik Yoo, a computer science and engineering undergraduate at KOREATECH. Research in robot reinforcement learning and selected software contributions.">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Insik Yoo | Research and Projects</title>
+  <link rel="alternate" hreflang="en" href="./index.html">
+  <link rel="alternate" hreflang="ko" href="./ko.html">
+  <link rel="alternate" hreflang="x-default" href="./index.html">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="#top">Insik Yoo</a>
+      <nav aria-label="Main navigation">
+        <a href="#news">News</a>
+        <a href="#research">Research</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#pull-requests">PRs</a>
+      </nav>
+      <div class="header-tools">
+        <a class="nav-github" href="https://github.com/insik03" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="language-link" href="./ko.html" hreflang="ko" lang="ko">한국어</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main-content">
+    <section class="profile" id="about" aria-labelledby="profile-title">
+      <div class="profile-copy">
+        <h1 id="profile-title"><span lang="en">Insik Yoo</span> <span class="name-ko" lang="ko">유인식</span></h1>
+        <p class="profile-role">Undergraduate Researcher · MICLAB, KOREATECH</p>
+        <p class="eyebrow">Reinforcement Learning · Robotics</p>
+        <div class="profile-bio">
+          <p class="profile-lead">I’m a computer science and engineering undergraduate at KOREATECH, advised by Prof. Sungjei Kim at MICLAB, studying reinforcement learning for quadruped navigation. I’m also designing and building a robotic arm that sorts misplaced recyclables for my capstone project, advised by Prof. Jun-Ki Min. I want to develop policies for navigation and manipulation on real robots and design experiments to understand how those policies transfer from simulation.</p>
+        </div>
+        <dl class="profile-facts">
+          <dt>Campus role</dt>
+          <dd><a href="#bcsd-education">Head of Backend Education at BCSD Lab</a></dd>
+          <dt>Advisors</dt>
+          <dd>Prof. Sungjei Kim (research, MICLAB) · Prof. Jun-Ki Min (engineering design, academic advisor)</dd>
+        </dl>
+        <ul class="tags chips" aria-label="Research interests"><li>Reinforcement Learning</li><li>Quadruped Locomotion</li><li>Sim-to-Real</li><li>Backend</li></ul>
+        <p class="opportunities">I’d be happy to hear about internships and industry-sponsored scholarships.</p>
+        <ul class="profile-links" aria-label="Related links">
+          <li><a href="mailto:dbdlstlr25@koreatech.ac.kr">dbdlstlr25@koreatech.ac.kr</a></li>
+          <li><a href="https://github.com/insik03">GitHub</a></li>
+        </ul>
+      </div>
+      <figure class="profile-figure">
+        <img src="./assets/profile.webp" width="440" height="440" alt="Portrait of Insik Yoo" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="section news" id="news" aria-labelledby="news-title">
+      <div class="section-heading"><h2 id="news-title">News</h2></div>
+      <ul class="news-list">
+        <li><time datetime="2026-12">Dec 2026</time><span>Started as Head of Backend Education at BCSD Lab.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span>Received the Best Paper Award at the 7th Symposium of the Cyber-Physical Convergence Industry Forum for the <a href="./anymal-c.html">ANYmal-C study</a>.</span></li>
+        <li><time datetime="2026-07">Jul 2026</time><span>Joined MICLAB as an undergraduate researcher on quadruped reinforcement learning.</span></li>
+        <li><time datetime="2026-03">Mar 2026</time><span>Transferred to KOREATECH, School of Computer Science and Engineering.</span></li>
+      </ul>
+    </section>
+
+    <section class="section research" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <h2 id="research-title">Research</h2>
+      </div>
+      <article class="publication" id="anymal" aria-labelledby="anymal-title">
+        <a class="publication-figure" href="./anymal-c.html" aria-label="Read about the ANYmal-C study">
+          <img src="./assets/anymal-course.webp" width="1280" height="720" alt="Simulated ANYmal-C facing four obstacles in a grid-marked corridor">
+        </a>
+        <div class="publication-copy">
+          <h3 id="anymal-title"><a href="./anymal-c.html">Performance Evaluation of PPO and SAC for Front LiDAR Based <span class="tech-name">ANYmal-C</span> Obstacle Navigation</a></h3>
+          <p class="publication-meta"><strong>I. Yoo</strong> (first author), G. Min, and S. Kim · 7th Symposium of the Cyber-Physical Convergence Industry Forum · Nov 2026</p>
+          <p>We compared PPO and SAC navigation policies with the same locomotion controller, observations, and rewards. PPO reached the goal more often and triggered more rotation-limit stops. Timeouts were a major source of failure for SAC.</p>
+          <div class="project-links"><a href="./anymal-c.html">Study details <span aria-hidden="true">→</span></a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section learning" id="learning" aria-labelledby="learning-title">
+      <div class="section-heading"><h2 id="learning-title">Robotics &amp; RL Projects</h2></div>
+      <div class="projects">
+          <article class="project project-with-image" id="so101" aria-labelledby="so101-title">
+            <div class="project-heading">
+              <p class="category">Capstone design · Advisor: Prof. Jun-Ki Min</p>
+              <h3 id="so101-title">Recycling Sorting Robot</h3>
+            </div>
+            <figure class="project-image concept-image">
+              <img src="./assets/so101-concept.webp" width="1286" height="1000" alt="Workstation concept showing a rail-mounted SO-101 arm above three 5-liter bins, with overhead RGB and thermal sensors and lighting" loading="lazy">
+              <figcaption>Team design concept with three 5 L bins</figcaption>
+            </figure>
+            <div class="project-copy">
+              <p>Our team designed a workstation with an SO-101 arm, guide rails, sensors, and bins to correct sorting errors. I designed thin rubber-padded jaws and a separate attachment that grips empty 2 L PET bottles by the neck.</p>
+              <p class="project-note">I checked clearances in CAD. Physical grasping and motion paths remain untested.</p>
+            </div>
+          </article>
+      </div>
+      <dl class="timeline">
+        <div id="sb3-her">
+          <dt>Hindsight Experience Replay with SB3</dt>
+          <dd>
+            <p>I reproduced the DQN + HER bit-flipping example and then used SAC with <code>HerReplayBuffer</code> for goal-conditioned parking. I used the <code>future</code> strategy to relabel replay transitions with goals reached later in the same episode.</p>
+            <details class="learning-demo">
+              <summary>Watch a parking rollout</summary>
+              <figure>
+                <video controls playsinline preload="none" poster="./assets/her-parking.webp" width="600" height="300" aria-label="SAC + HER agent parking among randomly placed cars">
+                  <source src="./assets/her-parking.mp4" type="video/mp4">
+                </video>
+                <figcaption>One SAC + HER rollout in HighwayEnv parking-v0. The green car is the learned agent; the blue square marks the goal slot.</figcaption>
+              </figure>
+            </details>
+            <div class="project-links"><a href="https://stable-baselines3.readthedocs.io/en/master/modules/her.html">SB3 HER documentation <span aria-hidden="true">↗</span></a></div>
+          </dd>
+        </div>
+        <div id="highway-driving">
+          <dt>Highway Driving Simulation</dt>
+          <dd>
+            <p>I trained an SB3 PPO policy on a four-lane <code>highway-v0</code> scenario. I experimented with speed rewards and collision penalties, then reviewed speed, lane changes, and collisions in simulated rollouts.</p>
+            <details class="learning-demo">
+              <summary>Watch a simulation rollout</summary>
+              <figure>
+                <video controls playsinline preload="none" poster="./assets/highway-driving.webp" width="600" height="150" aria-label="PPO agent driving in simulated highway traffic">
+                  <source src="./assets/highway-driving.mp4" type="video/mp4">
+                </video>
+                <figcaption>One PPO rollout in HighwayEnv. The green vehicle is the learned agent.</figcaption>
+              </figure>
+            </details>
+            <div class="project-links"><a href="https://highway-env.farama.org/environments/highway/">HighwayEnv documentation <span aria-hidden="true">↗</span></a></div>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title">Experience</h2>
+      </div>
+      <dl class="timeline">
+        <div id="bcsd-education">
+          <dt>BCSD Lab · Head of Backend Education</dt>
+          <dd><time datetime="2026-12">Dec 2026</time> to present</dd>
+        </div>
+        <div>
+          <dt>N2N Startup Club · Team Lead</dt>
+          <dd>Present</dd>
+        </div>
+        <div>
+          <dt>Neural Lab Startup Club · Team Member</dt>
+          <dd>Present</dd>
+        </div>
+        <div>
+          <dt>KOREATECH · Computer Science and Engineering</dt>
+          <dd>Transferred in <time datetime="2026-03">Mar 2026</time> · Expected graduation <time datetime="2028-02">Feb 2028</time></dd>
+        </div>
+        <div>
+          <dt>MICLAB · Undergraduate Researcher</dt>
+          <dd><time datetime="2026-07">Jul 2026</time> to <time datetime="2026-12">Dec 2026</time> · Reinforcement learning for quadruped robots</dd>
+        </div>
+        <div>
+          <dt>Cheongju University · Department of Artificial Intelligence Software</dt>
+          <dd>2022 to 2025 · Completed second year</dd>
+        </div>
+      </dl>
+
+      <section class="awards" id="awards" aria-labelledby="awards-title">
+        <h3 id="awards-title">Awards</h3>
+        <dl class="timeline">
+          <div>
+            <dt>7th Symposium of the Cyber-Physical Convergence Industry Forum</dt>
+            <dd><strong>Best Paper Award</strong> · <a href="./anymal-c.html">ANYmal-C navigation study</a></dd>
+          </div>
+          <div>
+            <dt>2026 Chungnam Anchor Startup Idea Competition</dt>
+            <dd><strong>Honorable Mention</strong> · Technology Entrepreneurship</dd>
+          </div>
+        </dl>
+      </section>
+    </section>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Other Projects</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project" id="sumeungil" aria-labelledby="sumeungil-title">
+          <div class="project-heading">
+            <p class="category">AI travel service · Team lead</p>
+            <h3 id="sumeungil-title">Sumeungil</h3>
+          </div>
+          <div class="project-copy project-standalone">
+            <p>Sumeungil recommends destinations and day trips using public tourism data, crowd estimates, and traveler preferences. I led the team, built preference controls and route displays for the AI itinerary planner, and improved attraction summaries generated by a local LLM.</p>
+            <p class="project-note">Submitted to the 2026 Tourism Data Utilization Competition.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>Ollama</li><li>Gemini</li><li>PostgreSQL</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/insik03/sumeungil">GitHub repository <span aria-hidden="true">↗</span></a>
+              <a href="https://sumeungil.co.kr/">Service website <span aria-hidden="true">↗</span></a>
+              <label class="arch-toggle"><input type="checkbox"> System architecture <span aria-hidden="true">↓</span></label>
+            </div>
+            <figure class="arch-figure">
+                <a href="./assets/sumeungil-architecture.webp"><img src="./assets/sumeungil-architecture.webp" width="1800" height="1000" alt="Sumeungil infrastructure: nginx, Next.js frontend, FastAPI backend, PostgreSQL, Ollama, Prometheus and backups on one NAVER Cloud VM, plus public data APIs and external services" loading="lazy"></a>
+                <figcaption>Production infrastructure on one NAVER Cloud VM with Docker Compose (Sep 2026).</figcaption>
+              </figure>
+          </div>
+        </article>
+
+          <article class="project" id="tollm" aria-labelledby="tollm-title">
+            <div class="project-heading">
+              <p class="category">Backend · Solo project</p>
+              <h3 id="tollm-title">Tollm</h3>
+            </div>
+            <div class="project-copy">
+              <p>An API gateway that unifies requests to multiple LLM providers. I built request rate limiting, usage quotas, response caching, and per-team usage reporting with Spring Boot and Redis.</p>
+              <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>Redis</li><li>MySQL</li></ul>
+              <div class="project-links"><a href="https://github.com/insik03/Tollm">GitHub repository <span aria-hidden="true">↗</span></a>
+                <label class="arch-toggle"><input type="checkbox"> Request pipeline <span aria-hidden="true">↓</span></label>
+              </div>
+              <figure class="arch-figure">
+                <a href="./assets/tollm-architecture.svg"><img src="./assets/tollm-architecture.svg" width="1160" height="600" alt="Tollm request pipeline: authentication, rate limit and quota, response cache, provider routing, logging" loading="lazy"></a>
+                <figcaption>Each /v1 request passes authentication, rate limiting, caching, and provider routing before it is logged.</figcaption>
+              </figure>
+          </div>
+        </article>
+
+          <article class="project" id="koin" aria-labelledby="koin-title">
+            <div class="project-heading">
+              <p class="category">Backend · BCSD Lab</p>
+              <h3 id="koin-title">KOIN</h3>
+            </div>
+            <div class="project-copy">
+              <p>I built recruitment posts and profiles for KOREATECH’s campus services platform. I also fixed board post ordering, bus service day persistence, and a menu lookup issue in the dietitian portal.</p>
+              <div class="project-links"><a href="#pull-requests">View merged pull requests <span aria-hidden="true">↓</span></a></div>
+            </div>
+          </article>
+
+
+          <article class="project project-with-image" id="night-rules" aria-labelledby="night-title">
+            <div class="project-heading">
+              <p class="category">Unreal Engine · Solo project</p>
+              <h3 id="night-title">Night Rules</h3>
+            </div>
+            <figure class="project-image project-image-dark game-image">
+              <img src="./assets/night-rules.webp" width="1000" height="560" alt="A handprint revealed by a UV flashlight on the wall of a dark boarding house" loading="lazy">
+              <figcaption>Windows prototype · UV investigation</figcaption>
+            </figure>
+            <div class="project-copy">
+              <p>I developed a psychological horror prototype about investigating a boarding house while following its rules. I implemented a handprint clue visible only under UV light and verified the scene in the Windows demo.</p>
+              <div class="project-links"><a href="https://github.com/insik03/night-rules">GitHub repository <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="section" id="pull-requests" aria-labelledby="pr-title">
+      <div class="section-heading"><h2 id="pr-title">Pull Requests</h2></div>
+      <p class="pr-intro">All of my pull requests are public on GitHub. Below is what they cover, with a few representative ones.</p>
+      <button class="pr-more" type="button" popovertarget="pr-activity">View more PR activity <span aria-hidden="true">↑</span></button>
+      <div class="pr-sheet" id="pr-activity" popover="auto" role="dialog" aria-labelledby="pr-sheet-title">
+        <div class="pr-sheet-heading">
+          <h3 id="pr-sheet-title">Pull Requests</h3>
+          <button type="button" popovertarget="pr-activity" popovertargetaction="hide" autofocus>Close</button>
+        </div>
+        <div class="pr-groups">
+          <article class="pr-group">
+            <h3>Sumeungil <span>Team lead · 102 authored · 101 merged</span></h3>
+            <ul>
+              <li><strong>AI itinerary planner</strong> Moved generation from a local Ollama model to the Gemini API (<a href="https://github.com/insik03/sumeungil/pull/63">#63</a>), let Gemini pick real candidate spots from a free-text request (<a href="https://github.com/insik03/sumeungil/pull/95">#95</a>), and added a 24-hour cache with daily cost limits (<a href="https://github.com/insik03/sumeungil/pull/136">#136</a>).</li>
+              <li><strong>Recommendations and data</strong> Weighted rare tags in match scores (<a href="https://github.com/insik03/sumeungil/pull/190">#190</a>), capped featured picks per category (<a href="https://github.com/insik03/sumeungil/pull/146">#146</a>), and seeded pet-friendly and barrier-free data (<a href="https://github.com/insik03/sumeungil/pull/114">#114</a>).</li>
+              <li><strong>Accounts and security</strong> Rebuilt signup so consent comes before an account exists (<a href="https://github.com/insik03/sumeungil/pull/168">#168</a>), added sliding 24-hour sessions (<a href="https://github.com/insik03/sumeungil/pull/83">#83</a>), and fixed issues from a full security review (<a href="https://github.com/insik03/sumeungil/pull/163">#163</a>).</li>
+              <li><strong>Releases and operations</strong> Opened a release PR for each version from v0.2.0 to v0.6.3, repaired failing CI checks (<a href="https://github.com/insik03/sumeungil/pull/42">#42</a>), and added a schema upgrade regression test after a deployment incident (<a href="https://github.com/insik03/sumeungil/pull/180">#180</a>).</li>
+            </ul>
+            <div class="project-links"><a href="https://github.com/insik03/sumeungil/pulls?q=is%3Apr%20author%3Ainsik03">All Sumeungil PRs <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pr-group">
+            <h3>BCSD Lab <span>12 merged</span></h3>
+            <ul>
+              <li><strong>KOIN team recruitment</strong> Built recruitment posts and profiles (<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2355">#2355</a>) and an API to delete individual notifications (<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2363">#2363</a>).</li>
+              <li><strong>Fixes</strong> Sorted board posts by registration date (<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2460">#2460</a>), saved bus running days in the admin timetable (<a href="https://github.com/BCSDLab/KOIN_API_V2/pull/2399">#2399</a>), and fixed a CORS block on the dietitian menu lookup (<a href="https://github.com/BCSDLab/BCSD_united/pull/118">BCSD_united#118</a>).</li>
+            </ul>
+            <div class="project-links"><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Ainsik03%20org%3ABCSDLab">All BCSD Lab PRs <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <p class="pr-updated">Public GitHub counts as of <time datetime="2026-12-04">Dec 4, 2026</time>.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <strong>Insik Yoo</strong>
+      <a href="https://github.com/insik03">GitHub @insik03 <span aria-hidden="true">↗</span></a>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
