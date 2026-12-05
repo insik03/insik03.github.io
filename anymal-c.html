@@ -38,10 +38,18 @@
         <p>We trained quadruped navigation policies with PPO and SAC under matched simulation conditions. We compared their goal-reaching rates and used rollout videos and logs to identify how each policy failed.</p>
       </header>
 
-      <figure class="research-visual">
-        <img src="./assets/anymal-course.webp" width="1280" height="720" alt="ANYmal-C at the start of a grid-marked corridor with four red obstacles" fetchpriority="high">
-        <figcaption>Fixed 8 m obstacle course in Isaac Lab</figcaption>
-      </figure>
+      <section class="rollout-comparison" id="rollouts" aria-labelledby="rollouts-title">
+        <h2 id="rollouts-title">Two successful runs on the 8 m course</h2>
+        <p>Six poses per run, sampled every 2 s from 0.4 to 10.4 s. Follow the robot from left to right. Later poses are more opaque. Both runs used evaluation seed 20261005.</p>
+        <figure>
+          <figcaption>PPO</figcaption>
+          <a href="./assets/anymal-ppo-motion.webp"><img src="./assets/anymal-ppo-motion.webp" width="1280" height="720" alt="Six successive positions of ANYmal-C under PPO control as it navigates around four obstacles"></a>
+        </figure>
+        <figure>
+          <figcaption>SAC</figcaption>
+          <a href="./assets/anymal-sac-motion.webp"><img src="./assets/anymal-sac-motion.webp" width="1280" height="720" alt="Six successive positions of ANYmal-C under SAC control as it navigates around four obstacles"></a>
+        </figure>
+      </section>
 
       <section class="section research-content" id="method" aria-labelledby="method-title">
         <div class="section-heading"><h2 id="method-title">Experimental setup</h2></div>

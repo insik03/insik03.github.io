@@ -158,8 +158,13 @@ code { font-family: Consolas, monospace; font-size: .9em; }
 .research-intro { padding-top: clamp(34px, 4.6vw, 60px); }
 .research-intro h1 { max-width: 32ch; margin-block: 12px; font-size: clamp(29px, 3.3vw, 43px); line-height: 1.16; letter-spacing: -.032em; font-weight: 600; text-wrap: balance; }
 .research-byline { margin-bottom: 12px; }
-.research-visual { margin-top: 22px; }
-.research-visual img { max-height: 390px; object-fit: contain; background: #f5f6f6; }
+.rollout-comparison { margin-top: 28px; }
+.rollout-comparison h2 { font-size: 20px; font-weight: 600; }
+.rollout-comparison p { margin-top: 4px; color: var(--muted); font-size: 14px; }
+.rollout-comparison figure { margin-top: 14px; }
+.rollout-comparison figcaption { margin-bottom: 4px; font-weight: 600; color: var(--ink); }
+.rollout-comparison a { display: block; }
+.rollout-comparison img { aspect-ratio: 3.5; object-fit: cover; object-position: center; }
 .research-content > dl + p { margin-top: 14px; }
 .result-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-block: 18px 12px; }
 table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
