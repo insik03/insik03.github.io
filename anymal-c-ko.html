@@ -49,6 +49,7 @@
           <figcaption>SAC</figcaption>
           <a href="./assets/anymal-sac-motion.webp"><img src="./assets/anymal-sac-motion.webp" width="1280" height="720" alt="SAC 정책으로 네 장애물 사이를 통과하는 ANYmal-C의 연속 자세 여섯 개"></a>
         </figure>
+        <p class="project-links"><a href="#failure-runs">실패 주행의 잔상 보기 ↓</a></p>
       </section>
 
       <section class="section research-content" id="method" aria-labelledby="method-title">
@@ -83,16 +84,18 @@
           </table>
         </div>
         <p class="figure-note">성공률은 완료된 에피소드를 분모로 사용합니다. 회전 제한 정지율에는 미완료 시도도 포함됩니다.</p>
-        <div class="result-columns failure-examples">
+        <section class="failure-runs" id="failure-runs" aria-labelledby="failure-runs-title">
+          <h3 id="failure-runs-title">두 주행은 왜 실패했을까?</h3>
+          <p>각 그림은 한 번의 주행에서 뽑은 여섯 자세를 겹친 것입니다. 나중 자세일수록 선명합니다. 아래 확대 컷 세 장은 실제 영상의 개별 프레임이며, 시간은 해당 주행의 시작을 기준으로 표시했습니다.</p>
           <figure>
-            <img src="./assets/anymal-ppo-turn.webp" width="760" height="428" alt="PPO 주행에서 ANYmal-C가 장애물이 놓인 통로 초반에 회전한 상태로 정지한 화면" loading="lazy">
-            <figcaption>PPO · 누적 회전 제한으로 정지한 사례</figcaption>
+            <a href="./assets/anymal-ppo-failure-motion.webp"><img src="./assets/anymal-ppo-failure-motion.webp" width="930" height="506" loading="lazy" alt="전진하며 방향을 바꾼 PPO의 여섯 자세와 0.4초, 4.8초, 11.6초의 확대 장면"></a>
+            <figcaption><strong>PPO · 누적 회전 제한</strong> · 로봇은 장애물 사이를 전진하면서 여러 차례 방향을 바꿨습니다. 코스 전방 6.35 m 지점에서 누적 회전량이 180.23°에 이르러 180° 제한으로 주행이 종료됐습니다. 로그에 장애물 접촉은 기록되지 않았습니다. 평가 시드 20261011.</figcaption>
           </figure>
           <figure>
-            <img src="./assets/anymal-sac-timeout.webp" width="760" height="428" alt="SAC 주행에서 제한 시간이 끝나도 ANYmal-C가 출발 구역 근처에 머문 화면" loading="lazy">
-            <figcaption>SAC · 목표에 도달하기 전에 시간이 끝난 사례</figcaption>
+            <a href="./assets/anymal-sac-failure-motion.webp"><img src="./assets/anymal-sac-failure-motion.webp" width="930" height="506" loading="lazy" alt="출발 표식 주변에 겹친 SAC의 여섯 자세와 같은 구역의 0.2초, 12.2초, 29.8초 확대 장면"></a>
+            <figcaption><strong>SAC · 출발 구역에서 시간 초과</strong> · 여섯 자세가 출발 구역에 겹쳐 있습니다. 가장 멀리 전진한 거리는 0.49 m였고, 30초가 지나 시간이 끝났을 때는 출발점에서 전방 0.03 m에 있었습니다. 확대 컷은 모두 같은 바닥 구역을 보여 줍니다. 평가 시드 20261006.</figcaption>
           </figure>
-        </div>
+        </section>
       </section>
 
       <section class="section research-content" id="follow-up" aria-labelledby="follow-up-title">

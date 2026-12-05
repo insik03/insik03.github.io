@@ -164,6 +164,11 @@ code { font-family: Consolas, monospace; font-size: .9em; }
 .rollout-comparison figure { margin-top: 14px; }
 .rollout-comparison figcaption { margin-bottom: 4px; font-weight: 600; color: var(--ink); }
 .rollout-comparison a { display: block; }
+.failure-runs { margin-top: 30px; }
+.failure-runs > p { margin-top: 6px; }
+.failure-runs figure { margin-top: 20px; }
+.failure-runs a { display: block; }
+.failure-runs figcaption { font-size: 15px; }
 .rollout-comparison img { aspect-ratio: 3.5; object-fit: cover; object-position: center; }
 .research-content > dl + p { margin-top: 14px; }
 .result-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-block: 18px 12px; }

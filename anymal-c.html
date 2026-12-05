@@ -49,6 +49,7 @@
           <figcaption>SAC</figcaption>
           <a href="./assets/anymal-sac-motion.webp"><img src="./assets/anymal-sac-motion.webp" width="1280" height="720" alt="Six successive positions of ANYmal-C under SAC control as it navigates around four obstacles"></a>
         </figure>
+        <p class="project-links"><a href="#failure-runs">See the failed runs ↓</a></p>
       </section>
 
       <section class="section research-content" id="method" aria-labelledby="method-title">
@@ -83,16 +84,18 @@
           </table>
         </div>
         <p class="figure-note">Success rates are calculated over completed episodes. Rotation-limit stop rates are calculated over all attempts, including incomplete episodes.</p>
-        <div class="result-columns failure-examples">
+        <section class="failure-runs" id="failure-runs" aria-labelledby="failure-runs-title">
+          <h3 id="failure-runs-title">How two runs failed</h3>
+          <p>Each image overlays six poses from one recorded run. Later poses carry more weight. The three close-ups below each overlay show individual frames, with time measured from the start of that episode.</p>
           <figure>
-            <img src="./assets/anymal-ppo-turn.webp" width="760" height="428" alt="A PPO rollout in which ANYmal-C turns and stops near the start of the obstacle course" loading="lazy">
-            <figcaption>PPO · Stopped at the cumulative rotation limit</figcaption>
+            <a href="./assets/anymal-ppo-failure-motion.webp"><img src="./assets/anymal-ppo-failure-motion.webp" width="930" height="506" loading="lazy" alt="Six PPO poses advancing through the course; close-ups at 0.4, 4.8 and 11.6 seconds show heading changes."></a>
+            <figcaption><strong>PPO · Cumulative rotation limit</strong> · The robot advanced through the obstacles, changing heading along the way. Its cumulative rotation reached 180.23°, triggering the 180° stop at 6.35 m on the course. The log recorded no obstacle contact. Evaluation seed 20261011.</figcaption>
           </figure>
           <figure>
-            <img src="./assets/anymal-sac-timeout.webp" width="760" height="428" alt="A SAC rollout in which ANYmal-C remains near the starting area when time runs out" loading="lazy">
-            <figcaption>SAC · Timed out before reaching the goal</figcaption>
+            <a href="./assets/anymal-sac-failure-motion.webp"><img src="./assets/anymal-sac-failure-motion.webp" width="930" height="506" loading="lazy" alt="Six overlapping SAC poses near the starting marker; the same area at 0.2, 12.2 and 29.8 seconds."></a>
+            <figcaption><strong>SAC · Timeout near the start</strong> · The poses overlap near the start. Forward progress peaked at 0.49 m, and the robot was only 0.03 m ahead of the origin when the 30 s limit expired. The close-ups keep the same patch of floor in view. Evaluation seed 20261006.</figcaption>
           </figure>
-        </div>
+        </section>
       </section>
 
       <section class="section research-content" id="follow-up" aria-labelledby="follow-up-title">
