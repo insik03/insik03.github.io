@@ -108,16 +108,16 @@ nav a { color: var(--muted); }
 }
 .project-heading { grid-area: title; display: flex; flex-direction: column; gap: 4px; }
 .project-heading h3 { order: -1; }
-.project h3, .timeline dt, .pr-group h3, .awards h3 { font-size: 16px; font-weight: 600; line-height: 1.45; }
+.project h3, .timeline dt, .pr-group h3 { font-size: 16px; font-weight: 600; line-height: 1.45; }
 .project-heading .category { font-size: 13px; line-height: 1.45; }
 .project-copy { grid-area: copy; }
 .project-image { grid-area: image; }
 .project-note { margin-top: 5px; }
 .project + .project, .learning .timeline > div { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--rule); }
 .timeline > div { padding-block: 8px; }
-.experience .timeline > div { grid-template-columns: minmax(0, .98fr) minmax(0, 1fr); font-size: 15px; }
-.awards { margin-top: 24px; }
-.awards h3 { margin-bottom: 4px; }
+:is(.experience, .awards) .timeline > div { grid-template-columns: minmax(0, .98fr) minmax(0, 1fr); font-size: 15px; }
+.awards .timeline dd > .award-certificate { display: block; width: fit-content; margin-top: 8px; }
+.award-certificate img { width: 128px; height: auto; margin-bottom: 4px; border: 1px solid var(--rule); }
 .planned { color: var(--muted); }
 code { font-family: Consolas, monospace; font-size: .9em; }
 .learning-demo summary { display: list-item; width: fit-content; min-height: 44px; padding-block: 10px; cursor: pointer; font-size: 14px; }
@@ -194,7 +194,7 @@ tr > :first-child { text-align: left; }
   .profile-links { grid-area: links; }
   .section { margin-top: 36px; }
   .section-heading { margin-bottom: 16px; }
-  .news-list li, .publication, .project, .timeline > div, .experience .timeline > div, .result-columns { grid-template-columns: minmax(0, 1fr); }
+  .news-list li, .publication, .project, .timeline > div, :is(.experience, .awards) .timeline > div, .result-columns { grid-template-columns: minmax(0, 1fr); }
   .news-list li { row-gap: 0; padding-block: 6px; }
   .publication { row-gap: 12px; }
   .publication-figure, .project-image { width: min(100%, 260px); }
