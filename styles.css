@@ -117,11 +117,12 @@ nav a { color: var(--muted); }
 .timeline > div { padding-block: 8px; }
 .experience .timeline > div { grid-template-columns: minmax(0, .98fr) minmax(0, 1fr); font-size: 15px; }
 .award-list { list-style: none; padding: 0; }
-.award-list li { display: flex; align-items: center; gap: 14px; padding-block: 8px; font-size: 15px; }
+.award-list li { display: grid; grid-template-columns: clamp(72px, 15vw, 88px) minmax(0, 1fr); align-items: center; column-gap: 16px; padding-block: 10px; font-size: 15px; }
+.award-list li > div { grid-column: 2; }
 .award-list li + li { border-top: 1px solid var(--rule); }
 .award-event { color: var(--muted); font-size: 13px; }
-.award-certificate { display: inline-flex; align-items: center; gap: 4px; min-height: 24px; margin-inline-start: 4px; vertical-align: middle; font-size: 12px; }
-.award-certificate img { width: 14px; height: 20px; object-fit: contain; }
+.award-certificate { display: block; grid-column: 1; }
+.award-certificate img { width: 100%; height: auto; border: 1px solid var(--rule); }
 .planned { color: var(--muted); }
 code { font-family: Consolas, monospace; font-size: .9em; }
 .learning-demo summary { display: list-item; width: fit-content; min-height: 44px; padding-block: 10px; cursor: pointer; font-size: 14px; }
