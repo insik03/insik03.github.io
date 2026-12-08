@@ -115,9 +115,13 @@ nav a { color: var(--muted); }
 .project-note { margin-top: 5px; }
 .project + .project, .learning .timeline > div { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--rule); }
 .timeline > div { padding-block: 8px; }
-:is(.experience, .awards) .timeline > div { grid-template-columns: minmax(0, .98fr) minmax(0, 1fr); font-size: 15px; }
-.awards .timeline dd > .award-certificate { display: block; width: fit-content; margin-top: 8px; }
-.award-certificate img { width: 128px; height: auto; margin-bottom: 4px; border: 1px solid var(--rule); }
+.experience .timeline > div { grid-template-columns: minmax(0, .98fr) minmax(0, 1fr); font-size: 15px; }
+.award-list { list-style: none; padding: 0; }
+.award-list li { display: flex; align-items: center; gap: 14px; padding-block: 8px; font-size: 15px; }
+.award-list li + li { border-top: 1px solid var(--rule); }
+.award-event { color: var(--muted); font-size: 13px; }
+.award-certificate { display: grid; justify-items: center; align-content: center; flex: 0 0 52px; min-height: 44px; margin-left: auto; font-size: 12px; }
+.award-certificate img { width: 48px; height: auto; border: 1px solid var(--rule); }
 .planned { color: var(--muted); }
 code { font-family: Consolas, monospace; font-size: .9em; }
 .learning-demo summary { display: list-item; width: fit-content; min-height: 44px; padding-block: 10px; cursor: pointer; font-size: 14px; }
@@ -194,7 +198,7 @@ tr > :first-child { text-align: left; }
   .profile-links { grid-area: links; }
   .section { margin-top: 36px; }
   .section-heading { margin-bottom: 16px; }
-  .news-list li, .publication, .project, .timeline > div, :is(.experience, .awards) .timeline > div, .result-columns { grid-template-columns: minmax(0, 1fr); }
+  .news-list li, .publication, .project, .timeline > div, .experience .timeline > div, .result-columns { grid-template-columns: minmax(0, 1fr); }
   .news-list li { row-gap: 0; padding-block: 6px; }
   .publication { row-gap: 12px; }
   .publication-figure, .project-image { width: min(100%, 260px); }
