@@ -120,8 +120,8 @@ nav a { color: var(--muted); }
 .award-list li { display: flex; align-items: center; gap: 14px; padding-block: 8px; font-size: 15px; }
 .award-list li + li { border-top: 1px solid var(--rule); }
 .award-event { color: var(--muted); font-size: 13px; }
-.award-certificate { display: grid; justify-items: center; align-content: center; flex: 0 0 52px; min-height: 44px; margin-left: auto; font-size: 12px; }
-.award-certificate img { width: 48px; height: auto; border: 1px solid var(--rule); }
+.award-certificate { display: inline-flex; align-items: center; gap: 4px; min-height: 24px; margin-inline-start: 4px; vertical-align: middle; font-size: 12px; }
+.award-certificate img { width: 14px; height: 20px; object-fit: contain; }
 .planned { color: var(--muted); }
 code { font-family: Consolas, monospace; font-size: .9em; }
 .learning-demo summary { display: list-item; width: fit-content; min-height: 44px; padding-block: 10px; cursor: pointer; font-size: 14px; }
